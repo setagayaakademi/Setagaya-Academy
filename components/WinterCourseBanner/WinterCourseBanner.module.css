@@ -1,0 +1,67 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: min(100%, var(--max-mobile));
+  margin: 0 auto;
+  padding: 14px 18px;
+  background: linear-gradient(110deg, var(--color-green-900), var(--color-green-700));
+  color: #ffffff;
+}
+
+.message {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.link {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--color-green-900);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.link:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 3px;
+}
+
+@media (max-width: 360px) {
+  .banner {
+    gap: 8px;
+    padding-inline: 12px;
+  }
+
+  .message {
+    font-size: 15px;
+  }
+
+  .link {
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .banner {
+    width: min(100%, var(--max-tablet));
+    padding: 16px 28px;
+  }
+
+  .message {
+    font-size: 19px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .banner {
+    width: min(calc(100% - 48px), var(--max-desktop));
+    padding: 16px 36px;
+  }
+}
