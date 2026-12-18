@@ -8,11 +8,13 @@ import { Footer } from "@/components/Footer/Footer";
 import { Header } from "@/components/Header/Header";
 import { Hero } from "@/components/Hero/Hero";
 import { MapSection } from "@/components/MapSection/MapSection";
+import { WinterCourseBanner } from "@/components/WinterCourseBanner/WinterCourseBanner";
 
 export default function Home() {
   return (
     <>
       <Header />
+      <WinterCourseBanner />
       <main>
         <Hero />
         <Access />
